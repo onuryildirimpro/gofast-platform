@@ -5,7 +5,7 @@
   "description": "GoFast Platform Monorepo",
   "author": "GoFast Team",
   "license": "UNLICENSED",
-  "packageManager": "pnpm@11.10.0",
+  "packageManager": "pnpm@11.11.0",
   "engines": {
     "node": ">=22.0.0",
     "pnpm": ">=11.0.0"
@@ -17,5 +17,8 @@
     "test": "turbo test",
     "format": "prettier --write ."
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "turbo": "^2.10.4",
+    "typescript": "^7.0.2"
+  }
 }
